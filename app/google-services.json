@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "606882990078",
+    "project_id": "messageme-753cd",
+    "storage_bucket": "messageme-753cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:606882990078:android:737bdd1f3639a87dd962af",
+        "android_client_info": {
+          "package_name": "com.innovators.messageme"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0HsFV20rH7_5uXIu3oonAqnmVEIL1I48"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
